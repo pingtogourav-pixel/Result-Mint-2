@@ -100,7 +100,7 @@ function Footer() {
     <div className="footer-grid">
       <div><Logo/><p>Performance marketing, creator-led growth and measurement built around outcomes.</p></div>
       <div><span>EXPLORE</span><Link to="/services">Services</Link><Link to="/case-studies">Case Studies</Link><Link to="/industries">Industries</Link><Link to="/clients">Clients</Link><Link to="/about">About</Link><Link to="/contact">Contact</Link></div>
-      <div><span>CONTACT</span><div className="footer-contact-links"><a href={`tel:${company.phone}`}>{company.phone}</a><a href={`mailto:${company.email}`}>{company.email}</a></div><p>Bengaluru, India</p></div>
+      <div><span>CONTACT</span><div className="footer-contact-links"><a href={`mailto:${company.email}`}>{company.email}</a></div><p>Bengaluru, India</p></div>
     </div>
     <div className="footer-bottom"><small>© {new Date().getFullYear()} Result Mint</small><small>Since 2019 · Growth, engineered.</small></div>
   </footer>;
